@@ -1,0 +1,144 @@
+[
+  {
+    "id": "V01",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 30000
+  },
+  {
+    "id": "V02",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 1030000
+  },
+  {
+    "id": "V03",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 1030000
+  },
+  {
+    "id": "V04",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 1030000
+  },
+  {
+    "id": "V05",
+    "automatic_discount": 69600,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 960400
+  },
+  {
+    "id": "V06",
+    "automatic_discount": 72000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 958000
+  },
+  {
+    "id": "V07",
+    "automatic_discount": 109999,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 920001
+  },
+  {
+    "id": "V08",
+    "automatic_discount": 110000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 920000
+  },
+  {
+    "id": "V09",
+    "automatic_discount": 110000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 920000
+  },
+  {
+    "id": "V10",
+    "automatic_discount": 72000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 1127999
+  },
+  {
+    "id": "V11",
+    "automatic_discount": 72000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 1098000
+  },
+  {
+    "id": "V12",
+    "automatic_discount": 72000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 1098001
+  },
+  {
+    "id": "V13",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 1170000
+  },
+  {
+    "id": "V14",
+    "automatic_discount": 110000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 999890000
+  },
+  {
+    "id": "V15",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "V16",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "V17",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "V18",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "V19",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "V20",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "V21",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "V22",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "V23",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "V24",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "V25",
+    "error": "INVALID_INPUT"
+  }
+]

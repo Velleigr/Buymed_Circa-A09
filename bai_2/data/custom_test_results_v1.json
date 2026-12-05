@@ -1,0 +1,159 @@
+[
+  {
+    "id": "T01",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 30000
+  },
+  {
+    "id": "T02",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 1
+  },
+  {
+    "id": "T03",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 609999
+  },
+  {
+    "id": "T04",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 610000
+  },
+  {
+    "id": "T05",
+    "automatic_discount": 69600,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 540401
+  },
+  {
+    "id": "T06",
+    "automatic_discount": 72000,
+    "voucher_discount": 0,
+    "shipping": 50000,
+    "total": 578000
+  },
+  {
+    "id": "T07",
+    "automatic_discount": 109999,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 836667
+  },
+  {
+    "id": "T08",
+    "automatic_discount": 110000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 836667
+  },
+  {
+    "id": "T09",
+    "automatic_discount": 110000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 836668
+  },
+  {
+    "id": "T10",
+    "automatic_discount": 110000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 1089999
+  },
+  {
+    "id": "T11",
+    "automatic_discount": 110000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 1060000
+  },
+  {
+    "id": "T12",
+    "automatic_discount": 110000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 1060001
+  },
+  {
+    "id": "T13",
+    "automatic_discount": 110000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 999890000
+  },
+  {
+    "id": "T14",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 1000000000,
+    "total": 1000000000
+  },
+  {
+    "id": "T15",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "T16",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "T17",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "T18",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "T19",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "T20",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "T21",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "T22",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "T23",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "T24",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "T25",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "T26",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "T27",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "T28",
+    "automatic_discount": 84000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 646000
+  }
+]

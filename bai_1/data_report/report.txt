@@ -1,0 +1,36 @@
+1: Tổng quan dữ liệu sau đánh giá
+Sau khi kiểm tra và xử lý dữ liệu theo các quy tắc nghiệp vụ được cung cấp, kết quả ghi nhận như sau:
+
+Tổng số dòng dữ liệu ban đầu: 50.
+Số đơn hàng hợp lệ: 20 (40%).
+Số bản ghi không đáp ứng điều kiện: 30 (60%).
+Số khách hàng có đơn hàng hợp lệ: 7.
+Tổng doanh thu sau hiệu chỉnh: 9.822.100 VND.
+
+2: Tổng quan dữ liệu đơn hàng bị lỗi
+Trong tổng số 30 bản ghi bị loại, nguyên nhân được phân loại như sau:
+
++ Đơn hàng chưa hoàn tất (STATUS): 22 chiếm 73,33%
++ Trùng lặp mã đơn hàng (DUPLICATE): 5 chiếm 16,67%
++ Giá trị âm (NEGATIVE_AMOUNT): 1 chiếm 3,33%
++ Thiếu giá trị (MISSING_AMOUNT): 1 chiếm 3,33%
++ Tiền tệ không hợp lệ (CURRENCY): 1 chiếm 3,33%
+Các bản ghi bị loại được lưu trong tệp excluded.csv, kèm theo số dòng, mã đơn hàng và nguyên nhân loại bỏ nhằm đảm bảo khả năng truy xuất và đối soát kết quả.
+
+3: Tổng quan dữ liệu doanh thu của đơn hàng valid
+Doanh thu của 7 khách hàng có đơn hàng hợp lệ được tổng hợp và sắp xếp theo thứ tự giảm dần như sau:
+Xếp hạng   Mã khách hàng     Doanh thu (VND)   Tỷ trọng
+-------------------------------------------------------
+1          C02               2.740.000          27,90%
+2          C05               1.590.000          16,19%
+3          C07               1.432.100          14,58%
+4          C01               1.230.000          12,52%
+5          C03               1.160.000          11,81%
+6          C06               1.110.000          11,30%
+7          C04               560.000             5,70%
+
+Khách hàng C02 có doanh thu cao nhất, đạt 2.740.000 VND, chiếm khoảng 27,90% tổng doanh thu hợp lệ và cao hơn khách hàng đứng thứ hai (C05) 1.150.000 VND.
+
+4: Kết luận: 
+Sau khi kiểm định 50 dòng dữ liệu ban đầu, có 20 đơn hàng đáp ứng đầy đủ các điều kiện nghiệp vụ, tạo ra tổng doanh thu hợp lệ là 9.822.100 VND.
+Khách hàng C02 có doanh thu cao nhất, đạt 2.740.000 VND, tương đương 27,90% tổng doanh thu.
